@@ -14,7 +14,6 @@ function getRawText(text) {
 }
 
 export default apiInitializer("0.11.1", (api) => {
-  const { iconNode } = require("discourse-common/lib/icon-library");
   const currentLocale = I18n.currentLocale();
 
   // Localization setup - keep only the button titles in translations
